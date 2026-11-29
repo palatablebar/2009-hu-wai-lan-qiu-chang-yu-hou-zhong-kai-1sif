@@ -1,0 +1,1 @@
+"""Closure register domain."""

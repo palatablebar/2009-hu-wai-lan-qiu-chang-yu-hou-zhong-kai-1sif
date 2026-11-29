@@ -1,0 +1,1 @@
+"""Reopening board domain."""
