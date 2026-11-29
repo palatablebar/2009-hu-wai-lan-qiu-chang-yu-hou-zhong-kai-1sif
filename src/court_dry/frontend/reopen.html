@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>二次雨后重开重签</title><link rel="stylesheet" href="/static/theme.css">
+<link rel="stylesheet" href="/static/reopen.css"><script src="/static/reopen.js" defer></script></head>
+<body><div class="page-body">
+<header class="masthead"><div><small>场馆运营 / 二次雨后重签</small>
+<h1>雨后重开预览 · 补测后重签本班开放清单</h1></div>
+<p id="reopen-cutoff" aria-label="二次签发截点"></p></header>
+<main class="reopen-workspace">
+<section class="panel" aria-labelledby="rv-title"><h2 id="rv-title">球场开放判定</h2>
+<p id="reopen-summary" class="secondary">正在载入</p><div id="reopen-venues" class="venue-grid"></div></section>
+<section class="panel" aria-labelledby="rs-title"><h2 id="rs-title">交班信息</h2>
+<dl class="stats"><div><dt>当前凭证</dt><dd id="reopen-active" style="font-size:14px">—</dd></div></dl>
+<p id="reopen-closures" class="secondary"></p>
+<p id="reopen-late" class="secondary"></p>
+<p id="reopen-labels" class="secondary"></p>
+<form id="reopen-form" class="actionbar"><label class="field">签发人
+<input id="reopen-operator" maxlength="40" value="值班领班" required></label>
+<button id="reopen-publish" class="action" type="submit" disabled>重签开放清单</button>
+<button id="reopen-refresh" class="action secondary" type="button">刷新预览</button></form>
+<div id="reopen-status" role="status" class="secondary"></div></section>
+<section class="panel" aria-labelledby="rr-title"><h2 id="rr-title">区块清单与依据</h2>
+<table class="reopen-table"><thead><tr><th>单号</th><th>球场</th><th>状态</th>
+<th>预测依据</th><th>干燥耗时</th><th>开放</th><th>处理依据</th></tr></thead>
+<tbody id="reopen-rows"></tbody></table></section>
+</main></div></body></html>
